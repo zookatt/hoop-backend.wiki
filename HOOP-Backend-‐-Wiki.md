@@ -1,3 +1,5 @@
+# HOOP Backend - Wiki
+
 HOOP es una aplicacion interna para gestionar incidencias en alojamientos turisticos. El backend permite crear usuarios internos, autenticar trabajadores, registrar incidencias, asignarlas por departamento y controlar su estado segun el rol del usuario.
 
 ## Paginas recomendadas
