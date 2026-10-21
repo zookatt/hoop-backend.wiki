@@ -12,7 +12,8 @@ HOOP es una aplicacion interna para gestionar incidencias en alojamientos turist
 6. [Base de datos y diagramas](06-Base-de-datos-y-diagramas.md)
 7. [DTOs y contratos](07-DTOs-y-contratos.md)
 8. [Testing y cobertura](08-Testing-y-cobertura.md)
-9. [Mejoras pendientes](09-Mejoras-pendientes.md)
+9. [Desplegue](Desplegue.md)
+10. [Mejoras pendientes](09-Mejoras-pendientes.md)
 
 ## Stack tecnico
 
