@@ -132,6 +132,15 @@ Antes de subir los cambios se puede comprobar la imagen localmente:
 ```powershell
 docker build -t hoop-backend .
 ```
+## CORS en Backend
+
+En SegurityConfig.java anadir la ruta de vercel para permitir hacer peticiones
+
+```
+config.setAllowedOrigins(List.of(
+        "http://localhost:5173",
+        "https://hoop-frontend.vercel.app"));
+```
 
 ## Configuracion en Render
 
@@ -148,6 +157,7 @@ DB_USERNAME=USUARIO_AIVEN
 DB_PASSWORD=CONTRASENA_AIVEN
 JWT_KEY=CLAVE_JWT_DE_PRODUCCION
 SPRING_DOCKER_COMPOSE_ENABLED=false
+CORS_ALLOWED_ORIGINS=http://localhost:5173,https://hoop-frontend.vercel.app
 ```
 
 `PORT` no se configura manualmente porque Render lo proporciona. Las variables `MYSQL_*` solo se utilizan para el contenedor MySQL local y tampoco se necesitan en Render.
